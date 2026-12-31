@@ -1,0 +1,229 @@
+[02:56:52] inicio resume parte=all
+=== 02:56:52 tai200_10_0.dat (n=200, m=10) dc=20 tf=10 ===
+  [02:56:52] dv01=0 concluido
+  [02:56:52] dv01=1 concluido
+  [02:56:52] dv01=2 concluido
+  [02:56:52] dv01=3 concluido
+  [02:56:52] dv01=4 concluido
+  [02:56:52] dv01=5 concluido
+  [02:56:52] dv01=6 concluido
+  [02:56:52] dv01=7 concluido
+=== 02:56:52 tai200_10_1.dat (n=200, m=10) dc=20 tf=10 ===
+  [02:56:52] dv01=0 concluido
+  [02:56:52] dv01=1 concluido
+  [02:56:52] dv01=2 concluido
+  [02:56:52] dv01=3 concluido
+  [02:56:52] dv01=4 concluido
+  [02:56:52] dv01=5 concluido
+  [02:56:52] dv01=6 concluido
+  [02:56:52] dv01=7 concluido
+=== 02:56:52 tai200_10_2.dat (n=200, m=10) dc=20 tf=10 ===
+  [02:56:52] dv01=0 concluido
+  [02:56:52] dv01=1 concluido
+  [02:56:52] dv01=2 concluido
+  [02:57:12] tai200_10_2.dat dv01=3 seed=3 -> 300497
+  [02:57:32] tai200_10_2.dat dv01=3 seed=4 -> 300497
+  [02:57:52] tai200_10_2.dat dv01=3 seed=5 -> 300497
+  [02:57:52] dv01=3 concluido
+  [02:58:12] tai200_10_2.dat dv01=4 seed=1 -> 297310
+  [02:58:32] tai200_10_2.dat dv01=4 seed=2 -> 297310
+  [02:58:52] tai200_10_2.dat dv01=4 seed=3 -> 297310
+  [02:59:12] tai200_10_2.dat dv01=4 seed=4 -> 297310
+  [02:59:32] tai200_10_2.dat dv01=4 seed=5 -> 297310
+  [02:59:32] dv01=4 concluido
+  [02:59:52] tai200_10_2.dat dv01=5 seed=1 -> 297310
+  [03:00:12] tai200_10_2.dat dv01=5 seed=2 -> 297310
+  [03:00:32] tai200_10_2.dat dv01=5 seed=3 -> 297310
+  [03:00:52] tai200_10_2.dat dv01=5 seed=4 -> 297310
+  [03:01:12] tai200_10_2.dat dv01=5 seed=5 -> 297310
+  [03:01:12] dv01=5 concluido
+  [03:01:32] tai200_10_2.dat dv01=6 seed=1 -> 300464
+[heartbeat 03:01:52] rodando...
+  [03:01:52] tai200_10_2.dat dv01=6 seed=2 -> 299952
+  [03:02:12] tai200_10_2.dat dv01=6 seed=3 -> 298035
+  [03:02:32] tai200_10_2.dat dv01=6 seed=4 -> 301373
+  [03:02:52] tai200_10_2.dat dv01=6 seed=5 -> 299426
+  [03:02:52] dv01=6 concluido
+  [03:03:12] tai200_10_2.dat dv01=7 seed=1 -> 295788
+  [03:03:32] tai200_10_2.dat dv01=7 seed=2 -> 295788
+  [03:03:52] tai200_10_2.dat dv01=7 seed=3 -> 295788
+  [03:04:12] tai200_10_2.dat dv01=7 seed=4 -> 295788
+  [03:04:32] tai200_10_2.dat dv01=7 seed=5 -> 295788
+  [03:04:32] dv01=7 concluido
+=== 03:04:32 tai200_20_0.dat (n=200, m=20) dc=20 tf=10 ===
+  [03:04:32] dv01=0 concluido
+  [03:04:32] dv01=1 concluido
+  [03:04:32] dv01=2 concluido
+  [03:04:32] dv01=3 concluido
+  [03:04:32] dv01=4 concluido
+  [03:04:33] dv01=5 concluido
+  [03:04:33] dv01=6 concluido
+  [03:04:33] dv01=7 concluido
+=== 03:04:33 tai200_20_1.dat (n=200, m=20) dc=20 tf=10 ===
+  [03:04:33] dv01=0 concluido
+  [03:05:13] tai200_20_1.dat dv01=1 seed=4 -> 396019
+  [03:05:53] tai200_20_1.dat dv01=1 seed=5 -> 396019
+  [03:05:53] dv01=1 concluido
+  [03:06:33] tai200_20_1.dat dv01=2 seed=1 -> 396019
+[heartbeat 03:06:52] rodando...
+  [03:07:13] tai200_20_1.dat dv01=2 seed=2 -> 396019
+  [03:07:53] tai200_20_1.dat dv01=2 seed=3 -> 396019
+  [03:08:33] tai200_20_1.dat dv01=2 seed=4 -> 396019
+  [03:09:13] tai200_20_1.dat dv01=2 seed=5 -> 396019
+  [03:09:13] dv01=2 concluido
+  [03:09:53] tai200_20_1.dat dv01=3 seed=1 -> 386017
+  [03:10:33] tai200_20_1.dat dv01=3 seed=2 -> 386017
+  [03:11:13] tai200_20_1.dat dv01=3 seed=3 -> 386017
+[heartbeat 03:11:52] rodando...
+  [03:11:53] tai200_20_1.dat dv01=3 seed=4 -> 386017
+  [03:12:33] tai200_20_1.dat dv01=3 seed=5 -> 386017
+  [03:12:33] dv01=3 concluido
+  [03:13:13] tai200_20_1.dat dv01=4 seed=1 -> 386405
+  [03:13:53] tai200_20_1.dat dv01=4 seed=2 -> 386405
+  [03:14:33] tai200_20_1.dat dv01=4 seed=3 -> 386405
+  [03:15:13] tai200_20_1.dat dv01=4 seed=4 -> 386405
+  [03:15:53] tai200_20_1.dat dv01=4 seed=5 -> 386405
+  [03:15:53] dv01=4 concluido
+  [03:16:33] tai200_20_1.dat dv01=5 seed=1 -> 386405
+[heartbeat 03:16:52] rodando...
+  [03:17:13] tai200_20_1.dat dv01=5 seed=2 -> 386405
+  [03:17:53] tai200_20_1.dat dv01=5 seed=3 -> 386405
+  [03:18:33] tai200_20_1.dat dv01=5 seed=4 -> 386405
+  [03:19:13] tai200_20_1.dat dv01=5 seed=5 -> 386405
+  [03:19:13] dv01=5 concluido
+  [03:19:53] tai200_20_1.dat dv01=6 seed=1 -> 389900
+  [03:20:33] tai200_20_1.dat dv01=6 seed=2 -> 390436
+  [03:21:13] tai200_20_1.dat dv01=6 seed=3 -> 391426
+[heartbeat 03:21:52] rodando...
+  [03:21:53] tai200_20_1.dat dv01=6 seed=4 -> 392557
+  [03:22:33] tai200_20_1.dat dv01=6 seed=5 -> 392530
+  [03:22:33] dv01=6 concluido
+  [03:23:13] tai200_20_1.dat dv01=7 seed=1 -> 416510
+  [03:23:53] tai200_20_1.dat dv01=7 seed=2 -> 416510
+  [03:24:33] tai200_20_1.dat dv01=7 seed=3 -> 416510
+  [03:25:13] tai200_20_1.dat dv01=7 seed=4 -> 416510
+  [03:25:53] tai200_20_1.dat dv01=7 seed=5 -> 416510
+  [03:25:53] dv01=7 concluido
+=== 03:25:53 tai200_20_2.dat (n=200, m=20) dc=20 tf=10 ===
+  [03:26:33] tai200_20_2.dat dv01=0 seed=1 -> 392558
+[heartbeat 03:26:52] rodando...
+  [03:27:13] tai200_20_2.dat dv01=0 seed=2 -> 392558
+  [03:27:53] tai200_20_2.dat dv01=0 seed=3 -> 392558
+  [03:28:33] tai200_20_2.dat dv01=0 seed=4 -> 392558
+  [03:29:13] tai200_20_2.dat dv01=0 seed=5 -> 392558
+  [03:29:13] dv01=0 concluido
+  [03:29:53] tai200_20_2.dat dv01=1 seed=1 -> 392558
+  [03:30:33] tai200_20_2.dat dv01=1 seed=2 -> 392558
+  [03:31:13] tai200_20_2.dat dv01=1 seed=3 -> 392558
+[heartbeat 03:31:52] rodando...
+  [03:31:53] tai200_20_2.dat dv01=1 seed=4 -> 392558
+  [03:32:33] tai200_20_2.dat dv01=1 seed=5 -> 392558
+  [03:32:33] dv01=1 concluido
+  [03:33:13] tai200_20_2.dat dv01=2 seed=1 -> 392558
+  [03:33:53] tai200_20_2.dat dv01=2 seed=2 -> 392558
+  [03:34:33] tai200_20_2.dat dv01=2 seed=3 -> 392558
+  [03:35:13] tai200_20_2.dat dv01=2 seed=4 -> 392558
+  [03:35:53] tai200_20_2.dat dv01=2 seed=5 -> 392558
+  [03:35:53] dv01=2 concluido
+  [03:36:33] tai200_20_2.dat dv01=3 seed=1 -> 385195
+[heartbeat 03:36:52] rodando...
+  [03:37:13] tai200_20_2.dat dv01=3 seed=2 -> 385195
+  [03:37:53] tai200_20_2.dat dv01=3 seed=3 -> 385195
+  [03:38:33] tai200_20_2.dat dv01=3 seed=4 -> 385195
+  [03:39:13] tai200_20_2.dat dv01=3 seed=5 -> 385195
+  [03:39:13] dv01=3 concluido
+  [03:39:53] tai200_20_2.dat dv01=4 seed=1 -> 386390
+  [03:40:33] tai200_20_2.dat dv01=4 seed=2 -> 386390
+  [03:41:13] tai200_20_2.dat dv01=4 seed=3 -> 386390
+[heartbeat 03:41:52] rodando...
+  [03:41:53] tai200_20_2.dat dv01=4 seed=4 -> 386390
+  [03:42:33] tai200_20_2.dat dv01=4 seed=5 -> 386390
+  [03:42:33] dv01=4 concluido
+  [03:43:13] tai200_20_2.dat dv01=5 seed=1 -> 386390
+  [03:43:53] tai200_20_2.dat dv01=5 seed=2 -> 386390
+  [03:44:33] tai200_20_2.dat dv01=5 seed=3 -> 386390
+  [03:45:13] tai200_20_2.dat dv01=5 seed=4 -> 386390
+  [03:45:53] tai200_20_2.dat dv01=5 seed=5 -> 386390
+  [03:45:53] dv01=5 concluido
+  [03:46:33] tai200_20_2.dat dv01=6 seed=1 -> 388726
+[heartbeat 03:46:52] rodando...
+  [03:47:13] tai200_20_2.dat dv01=6 seed=2 -> 389041
+  [03:47:53] tai200_20_2.dat dv01=6 seed=3 -> 390043
+  [03:48:33] tai200_20_2.dat dv01=6 seed=4 -> 390416
+  [03:49:13] tai200_20_2.dat dv01=6 seed=5 -> 389878
+  [03:49:13] dv01=6 concluido
+  [03:49:53] tai200_20_2.dat dv01=7 seed=1 -> 391309
+  [03:50:33] tai200_20_2.dat dv01=7 seed=2 -> 391309
+  [03:51:13] tai200_20_2.dat dv01=7 seed=3 -> 391309
+[heartbeat 03:51:52] rodando...
+  [03:51:53] tai200_20_2.dat dv01=7 seed=4 -> 391309
+  [03:52:33] tai200_20_2.dat dv01=7 seed=5 -> 391309
+  [03:52:33] dv01=7 concluido
+=== 03:52:33 tai500_20_0.dat (n=500, m=20) dc=50 tf=5 ===
+  [03:52:33] dv01=0 concluido
+  [03:52:33] dv01=1 concluido
+  [03:52:33] dv01=2 concluido
+  [03:52:33] dv01=3 concluido
+  [03:52:33] dv01=4 concluido
+  [03:52:33] dv01=5 concluido
+  [03:52:33] dv01=6 concluido
+  [03:53:23] tai500_20_0.dat dv01=7 seed=4 -> 2001720
+  [03:54:14] tai500_20_0.dat dv01=7 seed=5 -> 2001720
+  [03:54:14] dv01=7 concluido
+=== 03:54:14 tai500_20_1.dat (n=500, m=20) dc=50 tf=5 ===
+  [03:55:04] tai500_20_1.dat dv01=0 seed=1 -> 1950153
+  [03:55:54] tai500_20_1.dat dv01=0 seed=2 -> 1950153
+  [03:56:44] tai500_20_1.dat dv01=0 seed=3 -> 1950153
+[heartbeat 03:56:52] rodando...
+  [03:57:34] tai500_20_1.dat dv01=0 seed=4 -> 1950153
+  [03:58:24] tai500_20_1.dat dv01=0 seed=5 -> 1950153
+  [03:58:24] dv01=0 concluido
+  [03:59:14] tai500_20_1.dat dv01=1 seed=1 -> 1950153
+  [04:00:04] tai500_20_1.dat dv01=1 seed=2 -> 1950153
+  [04:00:54] tai500_20_1.dat dv01=1 seed=3 -> 1950153
+  [04:01:44] tai500_20_1.dat dv01=1 seed=4 -> 1950153
+[heartbeat 04:01:52] rodando...
+  [04:02:34] tai500_20_1.dat dv01=1 seed=5 -> 1950153
+  [04:02:34] dv01=1 concluido
+  [04:03:24] tai500_20_1.dat dv01=2 seed=1 -> 1950153
+  [04:04:14] tai500_20_1.dat dv01=2 seed=2 -> 1950153
+  [04:05:04] tai500_20_1.dat dv01=2 seed=3 -> 1950153
+  [04:05:54] tai500_20_1.dat dv01=2 seed=4 -> 1950153
+  [04:06:44] tai500_20_1.dat dv01=2 seed=5 -> 1950153
+  [04:06:44] dv01=2 concluido
+[heartbeat 04:06:52] rodando...
+  [04:07:34] tai500_20_1.dat dv01=3 seed=1 -> 1920062
+  [04:08:24] tai500_20_1.dat dv01=3 seed=2 -> 1920062
+  [04:09:15] tai500_20_1.dat dv01=3 seed=3 -> 1920062
+  [04:10:05] tai500_20_1.dat dv01=3 seed=4 -> 1920062
+  [04:10:55] tai500_20_1.dat dv01=3 seed=5 -> 1920062
+  [04:10:55] dv01=3 concluido
+  [04:11:46] tai500_20_1.dat dv01=4 seed=1 -> 1931188
+[heartbeat 04:11:52] rodando...
+  [04:12:38] tai500_20_1.dat dv01=4 seed=2 -> 1931188
+  [04:13:29] tai500_20_1.dat dv01=4 seed=3 -> 1931188
+  [04:14:20] tai500_20_1.dat dv01=4 seed=4 -> 1930787
+  [04:15:11] tai500_20_1.dat dv01=4 seed=5 -> 1931188
+  [04:15:11] dv01=4 concluido
+  [04:16:04] tai500_20_1.dat dv01=5 seed=1 -> 1945006
+[heartbeat 04:16:52] rodando...
+  [04:16:56] tai500_20_1.dat dv01=5 seed=2 -> 1945006
+  [04:17:49] tai500_20_1.dat dv01=5 seed=3 -> 1945006
+  [04:18:42] tai500_20_1.dat dv01=5 seed=4 -> 1945006
+  [04:19:35] tai500_20_1.dat dv01=5 seed=5 -> 1945006
+  [04:19:35] dv01=5 concluido
+  [04:20:25] tai500_20_1.dat dv01=6 seed=1 -> 1946228
+  [04:21:15] tai500_20_1.dat dv01=6 seed=2 -> 1952182
+[heartbeat 04:21:52] rodando...
+  [04:22:05] tai500_20_1.dat dv01=6 seed=3 -> 1945231
+  [04:22:55] tai500_20_1.dat dv01=6 seed=4 -> 1950991
+  [04:23:45] tai500_20_1.dat dv01=6 seed=5 -> 1951950
+  [04:23:45] dv01=6 concluido
+  [04:24:35] tai500_20_1.dat dv01=7 seed=1 -> 1994490
+  [04:25:25] tai500_20_1.dat dv01=7 seed=2 -> 1994490
+  [04:26:15] tai500_20_1.dat dv01=7 seed=3 -> 1994490
+[heartbeat 04:26:52] rodando...
+  [04:27:05] tai500_20_1.dat dv01=7 seed=4 -> 1994490
+  [04:27:55] tai500_20_1.dat dv01=7 seed=5 -> 1994490
+  [04:27:55] dv01=7 concluido
+[04:27:55] Pronto! Linhas no CSV: 321
