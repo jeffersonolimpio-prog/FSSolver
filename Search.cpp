@@ -49,6 +49,7 @@ int main(int argc, char *argv[]) {
       ("instance,i", po::value<std::vector<std::string>>(&iname), "path to instance file")
       ("iga", "run iga")
       ("seed", po::value<unsigned>(), "random seed")
+      ("only-construct", "only run initial construction")
       ("timelimit,t", po::value<unsigned>(&params.timelimit)->default_value(10), "time limit (s)")
       ("timefactor", po::value<unsigned>(&params.timefactor)->default_value(30), "time per shop operation (ms)")
       ("both", po::value<bool>(&params.both)->default_value(false), "use standard and reverse instance for initial heuristic (0,1)")
@@ -218,6 +219,12 @@ int main(int argc, char *argv[]) {
    SGEDecider d(I, dv, params.obj, params.np);
    std::chrono::system_clock::time_point start = std::chrono::system_clock::now();
    params.start = start;
+   if (vm.count("only-construct")) {
+      builder construct(I);
+      PFSSolution cs = initial_sol(I, d, params, rng, construct, start);
+      std::cout << cs.ms << std::endl;
+      return 0;
+   }   
 
    if (!vm.count("iga")) {
       std::cerr << "No algorithm specified! Running iga..." << std::endl;
