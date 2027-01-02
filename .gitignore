@@ -1,0 +1,24 @@
+# Ambiente virtual Python
+.venv/
+__pycache__/
+*.pyc
+
+# Build do C++
+build/
+cmake-build-*/
+*.o
+*.exe
+
+# Logs
+log_*.txt
+*.log
+
+# Resultados antigos/inválidos (não subir pro Git)
+resultados_tardiness.csv
+resultados_large.csv
+ranking_geral.csv
+melhor_por_instancia.csv
+resultados_final.csv
+instances/
+instances_test/
+instances_taillard_fsp/
